@@ -3,10 +3,13 @@
 <p align="center">Companion list to the survey <i>Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced AI: A Survey</i><br>
 Azmine Toushik Wasi<br>University of Surrey, United Kingdom</p>
 <p align="center">
-<img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license">
-<img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome">
-<img src="https://img.shields.io/badge/works-554-14284B.svg" alt="554 works">
-<img src="https://img.shields.io/badge/updated-December%202026-D4A017.svg" alt="Updated December 2026">
+  <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/index.html">
+    <img src="https://img.shields.io/badge/Explore%20in-Project%20Page-maroon.svg" /></a>
+  <img src="https://img.shields.io/badge/Papers-554-0072B2.svg" />
+  <a href="https://opensource.org/licenses/MIT">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" /></a>
+  <a href="#contributing-to-this-paper-list">
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" /></a>
 </p>
 
 <p align="center"><img src="assets/f03_taxonomy.png" width="92%" alt="Taxonomy of six axes and 24 sub-areas"></p>
