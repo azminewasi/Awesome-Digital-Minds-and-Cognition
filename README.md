@@ -834,9 +834,6 @@ Forecasts and timelines for capabilities and digital minds. 2 works, 0 dated 202
 @article{wasi2026digital,
   author  = {Azmine Toushik Wasi},
   title   = {Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced {AI}: A Survey},
-  journal = {ACM Computing Surveys},
-  volume  = {1},
-  number  = {1},
   year    = {2026}
 }
 ```
