@@ -4,7 +4,9 @@
 <b>Azmine Toushik Wasi</b></p>
 <p align="center">
   <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/index.html">
-    <img src="https://img.shields.io/badge/Explore%20in-Project%20Page-maroon.svg" /></a>
+    <img src="https://img.shields.io/badge/Read%20in-Project%20Page-maroon.svg" /></a>
+   <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/explorer.html">
+  <img src="https://img.shields.io/badge/Explore%20in-Project%20Website-maroon.svg" /></a>
   <img src="https://img.shields.io/badge/Papers-554-0072B2.svg" />
   <a href="https://opensource.org/licenses/MIT">
     <img src="https://img.shields.io/badge/License-MIT-yellow.svg" /></a>
