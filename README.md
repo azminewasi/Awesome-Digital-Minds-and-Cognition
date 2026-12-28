@@ -1,7 +1,7 @@
 <h1 align="center">Awesome Digital Minds and Cognition</h1>
 <p align="center"><b>A curated list of 554 works on digital minds, emergent cognition, and the safety and governance of advanced AI</b></p>
-<p align="center">Companion list to the survey <i>Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced AI: A Survey</i><br>
-Azmine Toushik Wasi<br>University of Surrey, United Kingdom</p>
+<p align="center">Companion list to the survey <b>Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced AI: A Survey</b> by 
+<b>Azmine Toushik Wasi</b></p>
 <p align="center">
   <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/index.html">
     <img src="https://img.shields.io/badge/Explore%20in-Project%20Page-maroon.svg" /></a>
