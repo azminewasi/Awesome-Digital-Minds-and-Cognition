@@ -13,7 +13,7 @@
   <a href="https://doi.org/10.20944/preprints202612.3360.v1">
     <img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202612.3360.v1-blue.svg" />
   </a>
-  <a href="https://doi.org/10.20944/preprints202612.3360.v1">
+  <a href="https://www.preprints.org/manuscript/202612.3360">
     <img src="https://img.shields.io/badge/PDF-Download-red.svg" />
   </a>
   <img src="https://img.shields.io/badge/Papers-554-0072B2.svg" />
