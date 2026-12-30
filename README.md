@@ -2,17 +2,29 @@
 <p align="center"><b>A curated list of 554 works on digital minds, emergent cognition, and the safety and governance of advanced AI</b></p>
 <p align="center">Companion list to the survey <b>Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced AI: A Survey</b> by 
 <b>Azmine Toushik Wasi</b></p>
+
 <p align="center">
   <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/index.html">
-    <img src="https://img.shields.io/badge/Read%20in-Project%20Page-maroon.svg" /></a>
-   <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/explorer.html">
-  <img src="https://img.shields.io/badge/Explore%20in-Project%20Website-maroon.svg" /></a>
+    <img src="https://img.shields.io/badge/Read%20in-Project%20Page-maroon.svg" />
+  </a>
+  <a href="https://azminewasi.github.io/research/Digital-Minds-Cognition/explorer.html">
+    <img src="https://img.shields.io/badge/Explore%20in-Project%20Website-maroon.svg" />
+  </a>
+  <a href="https://doi.org/10.20944/preprints202612.3360.v1">
+    <img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202612.3360.v1-blue.svg" />
+  </a>
+  <a href="https://doi.org/10.20944/preprints202612.3360.v1">
+    <img src="https://img.shields.io/badge/PDF-Download-red.svg" />
+  </a>
   <img src="https://img.shields.io/badge/Papers-554-0072B2.svg" />
   <a href="https://opensource.org/licenses/MIT">
-    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" /></a>
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" />
+  </a>
   <a href="#contributing-to-this-paper-list">
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" /></a>
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" />
+  </a>
 </p>
+
 
 <p align="center"><img src="assets/f03_taxonomy.png" width="92%" alt="Taxonomy of six axes and 24 sub-areas"></p>
 
@@ -836,11 +848,15 @@ Forecasts and timelines for capabilities and digital minds. 2 works, 0 dated 202
 ## Citation
 
 ```bibtex
-@article{wasi2026digital,
-  author  = {Azmine Toushik Wasi},
-  title   = {Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced {AI}: A Survey},
-  year    = {2026}
-}
+@article{202612.3360,
+	doi = {10.20944/preprints202612.3360.v1},
+	url = {https://doi.org/10.20944/preprints202612.3360.v1},
+	year = 2026,
+	month = {December},
+	publisher = {Preprints},
+	author = {Azmine Toushik Wasi},
+	title = {Digital Minds, Emergent Cognition, and the Safety and Governance of Advanced AI: A Survey},
+	journal = {Preprints}
 ```
 
 ## License
